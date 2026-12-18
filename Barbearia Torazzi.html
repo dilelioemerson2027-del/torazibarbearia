@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia Torazzi — Agende seu horário</title>
+<meta name="claude:search" content="Página de agendamento de uma barbearia em Curitiba. O cliente escolhe o serviço, o dia e o horário, coloca o nome e envia o pedido pronto pelo WhatsApp. Visual preto e dourado, estilo vintage de barbearia com reserva online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--card:#161616;--line:#2a2a2a;--ink:#f4f1e8;--mute:#a49f92;--gold:#c9a24a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font-family:Cinzel,Georgia,serif}h2{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0}
+a{color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(circle at 50% 0,#2b2210 0,#0b0b0b 65%);padding:34px 0 26px;text-align:center;border-bottom:1px solid var(--line)}
+.hero img{width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 3px var(--gold),0 10px 40px #c9a24a44}
+.hero h1{font-size:clamp(34px,7vw,52px);margin:16px 0 0;letter-spacing:.5px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--mute);margin:8px 0 0}
+.info{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:16px;font-size:14px;color:var(--mute)}
+.info b{color:var(--ink);font-weight:600}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFiNDAxMDAwMDUzMDMwMDAwMDAwNTAwMDA3ZTA1MDAwMDdhMDYwMDAwZDEwOTAwMDAyNzBmMDAwMDgwMGYwMDAwNDcxMDAwMDBjNDEwMDAwMDczMTYwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAlgCWAwEiAAIRAQMRAf/EAH8AAAICAwEAAAAAAAAAAAAAAAACAQMEBQcGEAABAwEEBgcGAwYHAAAAAAABAAIRIQMSMUEgIlFhcYEEEzAykaHwQEJSscHRECPhBTNicnPxFFNggpKywhEAAgECBQQCAwEBAQAAAAAAAREAITFBUWFxgRCRofCx0SDB4fEwQP/aAAwDAQACAAMAAAAB5QxMEtEktatgDwEzauxUxnGYS5LYEaYCVcCj23jPZycrBiB1YLZW4GyX2FL4/oPN7rGu0yLscirCe2i1WGJhZAKfa+N9kHLJWZhnWAzdxh3Y12VGJfW2P6fyvqobymxxrWTIt1OxicYovy6XqImKfbeH9wHKmWZidnrslG29esxKn9PGmRZ3mR5rdq1eR53LdN7rcCsPT04FcmQgl9c+58D74OUsEwX0ZCzm7DBMezOzPPOTu6NfUG5XUZUxsjWCzfh5WLcjI0WK/u/Be9DlZETD7PV7mt9Z6DV0JO83Hi2RvWazVY5HoLNTUG6t0URL2s1i46ylyHQeddFk5SARO40yLO/KMui3Yvqde63brSBFvqPEZkm81F9tbUpr1sXJhJtRej846OHKJRiJlWJhWcLdhq0Rt3Okz0bZa3BsaHqvh1ZlmYkECek8z6YHJWWSHlJJcIBiGAdHCHWAtEYGEULkWQOm8v6gHJo60EcmOsgcoOrhPKp6oByw6mBytupEnLzqBBzCOoActOpAcr6oEn//2gAIAQEAAQUC7EfiPYCyGoIIaB0RoNbK6O66S97C7HDtQmd0Nsosra87pZCsre6SxlmXY9ky7LrFF7lN9dFfcPSbKAXB7w66rznNIuih/CPwOjYWrAbhCs3OaGABdHtOrNvY0Lx1pF1zpemy0i0aVGnY2V5ASGOa8hrgCerNnbC/bulDpIVxpUFzrwk6peIOlZ2kK0uXryv2aNo1Mtiw2/7Q61AoWrEXMUqwuyLSdNmL/wB9axD7P8ukWcLu2fRtZWbTdMSxksse83Ts8bRrja3bdWYtE02t49c0MNo5a9oXC2cvznINtb9h3hhpWOqbQmemkhftAUd++7jejP6pdKsy21tx1Leji4OgybXo9HRTSsnSy3sXsTrV9quse0dc+823tAXOLh/irWevfPXWjwOk2gLLN8WjtOxeQ2zt5TqPZ0qwcn9HsiGmCbNrFZta49V0eyT+mWZVm6609IN+004XRrQMLbYuJFkDadHuprWtNnaOLjZ0Z0cBM6tys7er4cQI7CFguteT0dxThZuBsAm3Wl7nBwc8K6gO0hSQndIJbEoD2SVPs8+y/wD/2gAIAQMAAT8B0I7ENTMOCiao6TRTb+Fm83YAn6IZ8Vj90dBqvQrybaUNY5IORcnaAXxUzKncVe3H1H2QO45qdx8NqOA56DMVMXh4fNX/ADu8oRfgdn3V4Vxr5DNB4EY089qinrPQBhYgSVHND1uQ4IDf4Iuxz0g5SNiLvaf/2gAIAQIAAT8B0C6I39i60j16hWol1Rjjmg+IB5b/ALBAzpPcZ2cf7/dER63+s1ajXkm7wq524bAne7/KIHrYsN27D14ckPU6D5iiDJ2+vmrh3/L6p1kbwgTvmv380bOMJQs/0yVnIPz0HYFfBUCA3ExsKLD8QpXHx4V8FczkRO3jyzTm/wAQExnhB+oUfxDI4/DA8JTcXctC0w409c1dvXCIIEz4QupMAbA+u296qhYmoPvRPhh6yQs3aswbo8SMJpgPmnWRN/CXUxwGQ++9TrU58v10HNvKLpMBB07W8U6uHPenceSc7Y3jKazA4aRZIjBXXDAoWe2qj2j/2gAIAQEABj8C9sBh2+nsOI4ZreDWk0ROtrgTQxQZKM4rSKrHw7ajL0mJiYG5XxJuzRyBO3ugY+CrZ3OUIAw8HM48FDZc/GIkIS26SMMOzrPAZrBtnxtNbwTGk3Bhqbctx8VUye647Z+cHA8VQS4xHmr1qeSmIFDHBqu3iM3lvePrZkKpt6P5nGPM/qpLZHxMdejiqdjhDtuymSMhplwMzlwQDbo1jdn3hlkfFOcPhvxx4bHeSoJdSFetTyQdFNWm4iE6Ivd2uGEuPIUQ7pMGD8TvLLAIuN0CAMZmMZWqOwJyHmifyQMhF7xOK7vdzE3ecoskFs4zdw2j7KWwdUjOo4cEHNhtBSKTuVXB3l9UdUOeSIxoBsRmNuef6LWju4d7dKuwBHxyfXNQbjp+AXXYbAiNOLu3OJ4qLt2NmC2cF7851XdniVIEIUC7oVQ4cHfqtW8CqiniVRvMmtaZLCPM6Y5/JH+p9Va4G6/ZF0T5o0rZwZ23sfAoEwW9TLhFZOfjmrCYrMiO9WMU2oaescMJwyVRR5u8Jz8YTxQOD2ivPcukQ2IaMs5AKLYrF8Hhl/xXIf8AYdgOfyT7okhxPmu7jrYCsZ70XNHeoaCs5KANZouxGWyENWAzA3Rqq6BeziJ4lCkkTFOZTpEzV1BksJvgZCoUhuuN3rJO4f8ApvYNdtDoyw/VP3/3VgR/lqxA7vV0XRfiLRPgukubrS4gjC7v34oPkCXRUxqjFG57+H+5CwZ3jV5HyRt7SsarAiXYuYSuX1U7SfLT/pyfHAndtUujWzxQBrGFFdNQMA4YK/Mu2pzh73epQoTFMKIGktwoKInVk4mBNUBAIbhqyrwiYjAYK/RocY8f4U1vwjw09UCZrWCn7Yo2lduSaWtvhzZj5xwUPDmeceuCvNe084QLSDtBpIV4VnuA+7ImXcMtqAL6n1ite0B3CvrwUWdmXcfU/JXsy4Ry+yIbLq6tdu+PqE2l03a9hgJihNVBukzsIqdhbmrsOPI/eVIq1CWXqXq93Ba2t1lHA57OEZKYIrFVL+QGJ8Fq0IGFW8cJK9y6KRd+U5I3RA7O8XSd6OFMZFSFIvATlUTwRlxpjqukIYlx7pdXHd/ZYiRsCImjsd/b0OKArzwHDiq/6C//2gAIAQEBAT8higEEAgnHQ1gQReJVuJf9wzKJwd4fwEtBD0BBlygupAMvTfoVxbo9ZGLvHAOi/wCIQQHCBA3NVmdv3BDI5IKUWSLJzpDLJEACJibsr4OWrlOEEtM0ng4USAHcxtAzWCsOvcQAicMQjeL0/gICpUIwM3CYoBgsXACOVBVlQkBMJ0Ox1RgWVleyC1OJSMpp/IuWBJQoBsxqM6HFx0lM0OxAqaQjYJJRGzYYOKMYqAK3aIZVloTBB0UoKwYoM1209UDZg2Au6sDuDBwQqElTkmw8eUKWG3chBqlBmhDYQpS4Di1RHWk7vdBEAwEMnLwoEzooYhJZuMgzFaRLKm4GxIJpQ0CAKKPKyOSn6EbGYzS8QVndn0HTq4oAJkEAjQyQep2JtFBAFCBqEQTDCGLCwcIKAkuoOgBdARGUTYkAATBgAkAxikYLdRd1eZRY/F4/gi2rmjlEAGhgK4IllIkMmDRKC9dptSvAVEQmYEqcS1AEZFcMIh1UMooeZa0FB5co6EuE89TK0BKWBdvKAZKrLerMj4B3yMUrqqoho8W4W2GRmCRohpk04QCQIRxGBBoDUL1MLEnISw3WagfNYc2e1B9NICwOMkgGU0II1cFaMSRDBks6EFl85yvUQlbFoSKFWqiAyXybhO1npwljjs1FY+c95UhrHMG0Jwj9cJfQdBkCZMwVh2XVhvFERkaINkswV8xcjqoPa0F0gzuoZxN4VY92fDIg2MQINMx6RCML0imx3p8woqTDXIWnzGF8ILYZctsZXgA54f0ZUYh2FbVLMF4uLQdSWPM6WEJjjzMB6l7M0NcKBJYKOzXgrBCUNLwKgIMShjo1tCAI4gCg7ALQrG1JTbTEo5YUUyZMAqAxRI2xcjjnABEjYwikyDyIO8tnrIihJAhkrkCLQCoCFBIAYOvEEovaHVzqxl6PaNuop+AYVh8kOuEY0ri9YahJBmpPU2i+U1cSUMQHTgQoCHQSDnIriAUwC4Ca1VC4rGUkUmzmRAKsQAG38lYBMoKQXLCSMo3E0oSXYWpgbRAaBgJW7I9ShWViHvGlH13gFoEVVcwRhIBodcXXFvBJCIp7AQYtFsrozFae4cj8wh7fXYNlYXQhUGj7kgcQeai4ikju4CqtRCn6yGsBZWM0QEFtbuYePx82RbTKEh+SuH6rKWGzGJzfMFZjlPEfUgkSyAqo2BF1kRccxIAgD2tTDKUyoSgCBkFhEiim4bR14tE85AFbCwpaEUDFUqmYtAYCCkAIXXeGqkFhhFrZTDJ/JFbwpE1CgKbRrAMHwmAwAgQicqSari5A2Vcp5ODbIU4/nQmE/hVeEydAAKG4QTFL4ukK4A48wY3hAaYAPKV7AgqqwgSti4rL2LYS7QssFSmjcFjwIIA6NmxAd8C71jevRNcAn4LtBls00DNalbtDckNX3L+ErnsC1NVWBKJihojcSBm17VgpRhAiIINwoFN2gWIbKDiyuV816n8KzKt5pHgDRrHtWBJzgQHAURgPlwkaM5wVCiiUdQYKrZjiNDavA1AjxBrEliCwqAaFmppCRkqBD9grhbaArEhgxFE0oDRVG0BhlcUdTR6xAITUVVYAHFJS9dI0aqsCUIOpVdq/MK8AV38dIyf86H32k2/AtAMFCLHWFqEp1UyrhBUDowIULNinNPECCForthiB4g6IAClYzCpvDSoR2IQ1BuYeQbFQCdQaE1yphAozFj+0QwEO/R+roDH1B6l4GXChja0AEuE2BRszVe0JOSZMVOOg6mPqPxHQCCPoEExxwxwdXB1HRxuPpzDSOPoMt1fR9RD0fR9DCejn/9oADAMBAQIBAwEAABDNb2TNiYNshibFOC3zLusR3QwrZ7RmuTaQZI8OaKLB5sxAG5p6txyYBPeotaAh3AS1zUU0EEhjLiQIH0HUiQSXHl3ElMNLDGCHEKD/2gAIAQMBAT8Q/AM9P+L8s8v9mRswmEWun2YC/LRbMN6H9S/7e3uAglWFs4BqZRyg+6zusGrh7jO7a34I62m1rr9RNNKv9RcJmr4mzri/qIt7fX4XDcTcLsB5id8hbK29JkqLL1imoLJdj9GfKHITTVfiQdlRwfpy4MErZXsit1qo9eIGg7kNTdMOjZXMGp+JkFVa7FM1hW1/x+D79/c3gfeYVyTLCUcmmr3ec2szwra71S2zUyG35EBdTznH39d5k0nn/wBH/9oACAECAQE/EPwAg6B/xyRus/Rnok/2UaPp2oo/yzH5uKO7dEbaOhIQ9v8AUDeY8vH4VmL/AJIgVAhAPAMze5A0/wCIQFiywOQOfyOQfpP2YGOHPY/Vekwnk9TQB/UO1DTfgFl7+upIHhevom/GAT8zgrDhPY/XSKP/AEf/2gAIAQEBAT8QWYg6giCRKVNypLAC6lilJSgUPvohxYxQpTyf2EUUquWve+W0B197Qinr2mMCaj37hH7Z6lwRp0VRBAp0WrFXjW9tDnAWRg06T+uwYt4IRjhKFh3lXGuXvuJceaE0MYttoFqVnKGPvNYFOe2vOOEI9IMeRAJxAKdFME4EHKeBGWg9AuGjlek1x2Mhg+4GhMM4wsgqF/QBCoxQIU+K1NBsh1JmfTRjIwgdmb+4YLDj33eUpMUCV5ihHcKsFBVIeZcQ9e7x9Cui0U+cxHEASzyRIZUYhU7RWvOXZgD6QheflzqqpClzgN4jXFM86ZAMUqxh1WGYoXxWWAgx0a9EGF3Ch4z959QzB4Y4Q17lzaNrRgNuPrtBoJ2+pUuuSYEKAKCKxaGv1mv2rQ57WPu0IrfDEoDmj5EA4hxe5aEMsAQdBPJBUcd1VDT1EpVnowHJWXtESSzvggScEiPIDh8UgYauMMAu3YVW7waIUdNBj4gNL8Y+Z/hp8QdKt4Y8RHd0E0ZPz6YCx6ILMWwRm+VZIi9qyiDFgOXhWjau0u2EvfJHtHB74zFtkVWbgBYy2TmRcQgQSnlfVOQyD4/JPYsewBUeQdHzTmBoHD/fRH7aWKwyf1KyC7v9ljp0ucB6pTlAwQEMxgseKGEcBNfrkodlxAhBlgOfsqTDXenYqTGaH+XLJcCQVIv856cIQUamCd0B/RBPMsSK7ObJguzOpk2kZcifK/6923YQRSna3DeefwYgMELYMtyD3hq/b7gLCuVh4vPUB/Om+Ok3UBDOIGzBJVQG+FyIDmMpTKsNn8Ta0n+2ZTp1gH7Y7A5YkzB5ALGUfG8KzUAlwEHaBhe7S/RHlqSDm6vtKNUFVU1H6QL7I5sA4DKfS6gVe6UcofDCVCo4pH/gPOvUecFwT/MgOhEJHSYLXn8uwDBdnqoK+CWcXTY6sncKEWibMLhOJhGd3EaVD+cKggJRVfKg3mHQIeNQope2gzR5iPsiQeLQDkVbkcGnuUJJKyveGG9+egMMMay4QdIGE2LYJYKif5DvQr9iXC73NcThhaEEVAYljCZqmIAupKj45osGzjKGs2EgAviOePyRtaQxh9AkC7SuMNafxtL/AJIdFAKQzGRBuiH6pBaUz99EBm8eEI4gMavJQwSxALCXCtpBJvtueixmTKD+kSjP6FTGxST0b7uEQzZaLGiLnu1lb1UtH++E+B7FL+xL66AknrFieqU2SoWTkOdsjCEqouRjhidVhaIf4QH6Q+UbgtEukYAfrICQiP8AVk7kIojAnFpgHZFf3FfYYf4Tg9smhkFCCkpdoO3Oslx4qky3AuKjADHa9JkgKIsFyRW6iDMMXWkYLLTIkADDlwIDzgzly+UwK1VKuBcbDtBG3+zNnr/qgrCFGBNxwf2zGMJE0ICroPDsaofhIOiVvoAfZCWLjDLB8ai28SZt4/cLFoEuP/jEJxRCPi+CXu6UaV1SxvbHYr4JqB9TZbuGRToI8EhpQC9lTXWpzTV6kNtD7xAHT33xNA4nMcEIMjLWiHgJWzeS2HAnB3kKfYJO9kEBiGDvNfEbkBiBP0ZIzERZbZ/8egwR2o9ouDFCteExMACdzgpa+8WY3rAzOZYpOcYEfMQq0uORFlMCsPQsoMV61lcTs8Nv5N3N4I+0Exwg6QqEyQCC4CxmWJ241GxS9NOIJBWTdASuhzH+o552PSEtFQ025ezZKwwv5PQRexLIKTluug8SJQt2/wBwcGEoLtjt+oiVRQknjoCvUigA6AcRGjGBuJgdsKOM7c6Y4QxRE6e4S2iMAMMG2EIgC0Lp8GAIU+IRmyOWtCBvMT4lDAFA4UvAKEjA8BEYxEbfv/JxMT1z1642XboHQTVGo9YFUYJltDcvAlYBWLuwhQHxUHQDmEQ3H0VggBwvtKoWcatBmgMu26AoSOGf/9k=" alt="Logo da Barbearia Torazzi">
+    <h1>Barbearia <span>Torazzi</span></h1>
+    <p>Marque seu horário em menos de um minuto, a qualquer hora do dia.</p>
+    <div class="info">
+      <span><b>Endereço:</b> R. Des. Westphalen, 15 · 10º andar · Centro · Curitiba</span>
+      <span><b>WhatsApp:</b> (41) 99829-8148</span>
+    </div>
+  </div>
+</header>
+
+<style>
+main{padding:28px 0 40px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+.step h2{font-size:24px;margin-bottom:14px}
+.step h2 small{font-family:Inter,sans-serif;font-size:14px;color:var(--mute);font-weight:400;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;background:#0f0f0f;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px;text-align:left}
+.opt strong{display:block;font-weight:600}
+.opt span{font-size:13px;color:var(--mute)}
+.opt[aria-pressed=true]{border-color:var(--gold);background:#231c0b}
+.opt[aria-pressed=true] span{color:var(--gold)}
+.opt:disabled{opacity:.35;cursor:not-allowed}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.days .opt{flex:0 0 86px;text-align:center;scroll-snap-align:start}
+.times{grid-template-columns:repeat(auto-fill,minmax(82px,1fr))}
+.times .opt{text-align:center;padding:10px 6px}
+.empty{color:var(--mute);margin:0}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+input{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:#0f0f0f;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px}
+input:focus{border-color:var(--gold);outline:none}
+</style>
+<main class="wrap">
+  <section class="step">
+    <h2>1. Serviço</h2>
+    <div class="grid" id="servicos"></div>
+  </section>
+  <section class="step">
+    <h2>2. Dia</h2>
+    <div class="days" id="dias"></div>
+  </section>
+  <section class="step">
+    <h2>3. Horário <small id="horaInfo"></small></h2>
+    <div class="grid times" id="horas"></div>
+  </section>
+  <section class="step">
+    <h2>4. Seu nome</h2>
+    <label for="nome">Como podemos te chamar?</label>
+    <input id="nome" autocomplete="name" placeholder="Ex.: João">
+  </section>
+</main>
+
+<style>
+.bar{position:sticky;bottom:0;background:#0b0b0bee;backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.resumo{font-size:14px;color:var(--mute)}
+.resumo b{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--gold);color:#141005;font-weight:700;text-decoration:none;font-family:Oswald,sans-serif;font-size:18px;letter-spacing:.3px}
+.btn[aria-disabled=true]{background:#3a3a3a;color:#8a8a8a;pointer-events:none}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:22px 0 30px}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <div class="resumo" id="resumo">Escolha serviço, dia e horário.</div>
+    <a class="btn" id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Agendar pelo WhatsApp</a>
+  </div>
+</div>
+<footer>Seg 9h–21h · Ter a Sex 8h–22h · Sáb 8h–21h · Dom fechado</footer>
+
+<script>
+{
+const ZAP='5541998298148';
+const servicos=[
+  {n:'Corte',d:'30 min'},
+  {n:'Corte militar',d:'30 min'},
+  {n:'Degradê / fade',d:'40 min'},
+  {n:'Corte na navalha',d:'40 min'},
+  {n:'Corte afro',d:'40 min'},
+  {n:'Barba',d:'30 min'},
+  {n:'Corte + barba',d:'1 h'},
+  {n:'Corte infantil',d:'30 min'}
+];
+// dia da semana: [abre, fecha] em minutos; null = fechado
+const horario={0:null,1:[540,1260],2:[480,1320],3:[480,1320],4:[480,1320],5:[480,1320],6:[480,1260]};
+const semana=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const meses=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const st={s:null,d:null,h:null};
+const $=id=>document.getElementById(id);
+
+const dias=[];
+const hoje=new Date();hoje.setHours(0,0,0,0);
+for(let i=0;i<14;i++){const d=new Date(hoje);d.setDate(hoje.getDate()+i);dias.push(d)}
+
+function pad(n){return String(n).padStart(2,'0')}
+function rotulo(d,i){return i===0?'Hoje':i===1?'Amanhã':semana[d.getDay()]}
+
+function drawServ(){
+  $('servicos').innerHTML=servicos.map((s,i)=>`<button class="opt" data-i="${i}" aria-pressed="${st.s===i}"><strong>${s.n}</strong><span>${s.d}</span></button>`).join('');
+}
+function drawDias(){
+  $('dias').innerHTML=dias.map((d,i)=>{const f=!horario[d.getDay()];return `<button class="opt" data-i="${i}" aria-pressed="${st.d===i}" ${f?'disabled':''}><strong>${rotulo(d,i)}</strong><span>${d.getDate()} ${meses[d.getMonth()]}</span></button>`}).join('');
+}
+function slots(i){
+  const d=dias[i],h=horario[d.getDay()];if(!h)return[];
+  const out=[],agora=new Date();
+  for(let m=h[0];m<h[1];m+=30){
+    const t=new Date(d);t.setHours(0,m,0,0);
+    if(t>agora)out.push(pad(Math.floor(m/60))+':'+pad(m%60));
+  }
+  return out;
+}
+function drawHoras(){
+  const el=$('horas');
+  if(st.d===null){el.innerHTML='<p class="empty">Escolha um dia primeiro.</p>';$('horaInfo').textContent='';return}
+  const l=slots(st.d);
+  $('horaInfo').textContent=l.length?l.length+' livres':'';
+  el.innerHTML=l.length?l.map(h=>`<button class="opt" data-h="${h}" aria-pressed="${st.h===h}">${h}</button>`).join(''):'<p class="empty">Sem horários neste dia.</p>';
+}
+function update(){
+  const nome=$('nome').value.trim();
+  const ok=st.s!==null&&st.d!==null&&st.h;
+  const btn=$('enviar');
+  if(ok){
+    const d=dias[st.d],dt=`${semana[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+    $('resumo').innerHTML='';
+    const b=document.createElement('b');b.textContent=`${servicos[st.s].n} · ${dt} · ${st.h}`;
+    $('resumo').append(b);
+    const msg=`Olá, Torazzi! Quero agendar:\n✂️ ${servicos[st.s].n}\n📅 ${dt}\n🕐 ${st.h}`+(nome?`\nNome: ${nome}`:'');
+    btn.href=`https://wa.me/${ZAP}?text=${encodeURIComponent(msg)}`;
+    btn.setAttribute('aria-disabled','false');
+  }else{
+    $('resumo').textContent='Escolha serviço, dia e horário.';
+    btn.href='#';btn.setAttribute('aria-disabled','true');
+  }
+}
+
+$('servicos').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;st.s=+b.dataset.i;drawServ();update()});
+$('dias').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b||b.disabled)return;st.d=+b.dataset.i;st.h=null;drawDias();drawHoras();update()});
+$('horas').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;st.h=b.dataset.h;drawHoras();update()});
+$('nome').addEventListener('input',update);
+
+drawServ();drawDias();drawHoras();update();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
